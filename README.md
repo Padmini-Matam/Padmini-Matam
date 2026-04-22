@@ -1,7 +1,10 @@
 Hi, I'm Padmini 👋
 🎓 B.E. student in Artificial Intelligence & Data Science (2026)
+
 💼 Operations Associate Intern at Deccan AI
+
 🔍 Interested in Software Engineering, Backend Development, and Applied Machine Learning
+
 
 👩‍💻 About Me
 I am a final-year engineering student with a strong foundation in computer science fundamentals and hands-on experience through industry internships, research work, and academic projects. I enjoy understanding how systems work end-to-end and applying my knowledge to solve real-world problems.
